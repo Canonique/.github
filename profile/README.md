@@ -11,8 +11,8 @@ We make developer tools and libraries, and we work in the open.
 | [Catch3](https://github.com/Canonique/catch3) | A C++17 test framework with a parallel runner, property checks and snapshots. [catch3.uk](https://catch3.uk/) | Released |
 | [LibZstd.NET](https://github.com/Canonique/libzstd.net) | libzstd for .NET, as a safe API and as raw bindings. | Released |
 | [Outil](https://github.com/Canonique/outil) | Build automation: a project's tasks in one file. | In development |
-| [fyamloxide](https://github.com/Canonique/fyamloxide) | YAML for Rust over libfyaml, with positions, comments and limits. | In development |
-| [rUmka](https://github.com/Canonique/rumka) | The scripting language Umka, embedded in Rust. | In development |
+| [fyamloxide](https://github.com/Canonique/fyamloxide) | YAML for Rust over libfyaml, with positions, comments and limits. | Released |
+| [rUmka](https://github.com/Canonique/rumka) | The scripting language Umka, embedded in Rust. | Released |
 
 ### Standards and Licenses
 
