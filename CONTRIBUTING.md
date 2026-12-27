@@ -11,6 +11,7 @@ a repository's own guide takes precedence and names its build, tests and checks.
    be green before it is merged.
 4. **Write in English.** Code comments, documentation, commit messages and pull request descriptions are in English
    (en-US).
-5. **License.** By contributing, you agree that your contribution is licensed under the repository's license.
+5. **License.** By contributing, you confirm that you have the right to submit your contribution, and you agree that it
+   is licensed under the repository's license.
 
 Everyone taking part follows our [Code of Conduct](CODE_OF_CONDUCT.md).
